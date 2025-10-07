@@ -1,0 +1,386 @@
+/* Colorful CSS Template for Meet Savani - Web Development Practices */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #3498db;     /* Blue */
+    --secondary-color: #e74c3c;   /* Red */
+    --success-color: #2ecc71;     /* Green */
+    --warning-color: #f39c12;     /* Orange */
+    --info-color: #9b59b6;        /* Purple */
+    --dark-color: #2c3e50;        /* Dark Blue */
+    --light-color: #ecf0f1;       /* Light Gray */
+    --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    --gradient-5: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--gradient-1);
+    line-height: 1.6;
+    color: #333;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+}
+
+/* Header */
+.header {
+    background: var(--gradient-2);
+    color: white;
+    padding: 25px 0;
+    margin-bottom: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.header p {
+    font-size: 16px;
+    margin-top: 8px;
+    opacity: 0.9;
+}
+
+/* Navigation */
+.nav {
+    background: var(--gradient-3);
+    padding: 15px 0;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav li {
+    margin: 0 10px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    display: block;
+    border-radius: 25px;
+    transition: all 0.3s;
+    font-weight: 500;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.nav a:hover {
+    background-color: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Forms */
+.form-container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 25px;
+    background: var(--gradient-4);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s;
+    background: rgba(255,255,255,0.9);
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px rgba(52, 152, 219, 0.3);
+    background: white;
+}
+
+/* Buttons */
+.btn {
+    background: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin: 8px;
+    transition: all 0.3s;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(52, 152, 219, 0.4);
+}
+
+.btn-primary {
+    background: var(--gradient-3);
+}
+
+.btn-success {
+    background: var(--gradient-4);
+}
+
+.btn-danger {
+    background: var(--gradient-2);
+}
+
+.btn-warning {
+    background: var(--gradient-5);
+}
+
+/* Tables */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.table th,
+.table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.table th {
+    background: var(--gradient-1);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.table tr:hover {
+    background: rgba(52, 152, 219, 0.1);
+    transform: scale(1.01);
+    transition: all 0.3s;
+}
+
+/* Messages */
+.message {
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 5px solid;
+    font-weight: 500;
+}
+
+.message.success {
+    background: linear-gradient(135deg, #d4edda, #c3e6cb);
+    color: #155724;
+    border-left-color: var(--success-color);
+}
+
+.message.error {
+    background: linear-gradient(135deg, #f8d7da, #f5c6cb);
+    color: #721c24;
+    border-left-color: var(--secondary-color);
+}
+
+.message.warning {
+    background: linear-gradient(135deg, #fff3cd, #ffeaa7);
+    color: #856404;
+    border-left-color: var(--warning-color);
+}
+
+.message.info {
+    background: linear-gradient(135deg, #d1ecf1, #bee5eb);
+    color: #0c5460;
+    border-left-color: var(--info-color);
+}
+
+/* Cards */
+.card {
+    background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(255,255,255,0.7));
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    margin: 20px 0;
+    padding: 25px;
+    transition: all 0.3s;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.card-header {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid;
+    border-image: var(--gradient-2) 1;
+    color: var(--dark-color);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 25px 0;
+    border-top: 2px solid;
+    border-image: var(--gradient-1) 1;
+    color: var(--dark-color);
+    font-weight: 500;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.card, .btn, .form-container {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.header {
+    animation: pulse 2s infinite;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        padding: 20px;
+        margin: 10px;
+        border-radius: 10px;
+    }
+    
+    .nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav li {
+        margin: 5px 0;
+    }
+    
+    .form-container {
+        padding: 20px;
+    }
+    
+    .table {
+        font-size: 12px;
+    }
+    
+    .header h1 {
+        font-size: 24px;
+    }
+}
+
+/* Special Effects */
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s;
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Utility Classes */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+.mb-10 { margin-bottom: 10px; }
+.mb-20 { margin-bottom: 20px; }
+.mt-10 { margin-top: 10px; }
+.mt-20 { margin-top: 20px; }
+.hidden { display: none; }
+.visible { display: block; }
+
+/* Practice-specific colors */
+.practice-6 { --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.practice-7 { --primary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+.practice-8 { --primary-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+.practice-9 { --primary-gradient: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+.practice-10 { --primary-gradient: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+.practice-11 { --primary-gradient: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); }
+.practice-12 { --primary-gradient: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); }
+.practice-13 { --primary-gradient: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%); }
+.practice-14 { --primary-gradient: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); }
